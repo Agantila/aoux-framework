@@ -8,11 +8,15 @@
 [![Heuristics](https://img.shields.io/badge/Heuristics-18-orange)](docs/05-heuristics.md)
 [![Patterns](https://img.shields.io/badge/Patterns-24-purple)](docs/04-ux-patterns.md)
 
+Created by **[AGANTILA](https://www.agantila.com)** — *Deniz Yilmaz*
+
 ---
 
 ## What is AOUX?
 
 AOUX (Agent OS UX Engineering Framework) is a comprehensive, open methodology for designing and evaluating user experience in agent-operating-system environments. It bridges classical UX methods with new agentic usability approaches, enabling structured development of agent teams within organizations — modularly scalable from a single department to the entire enterprise.
+
+Originally developed by [AGANTILA](https://www.agantila.com) as an internal research project, AOUX is now released as an open framework for the global community.
 
 **Philosophy:** From Operator to Orchestrator — UX for a world where humans lead agents, not operate tools.
 
@@ -295,7 +299,7 @@ If you use AOUX in research or publications, please cite:
 ```bibtex
 @misc{aoux2026,
   title={AOUX Framework: Agent OS UX Engineering Framework},
-  author={AOUX Framework Project},
+  author={AGANTILA / Deniz Yilmaz},
   year={2026},
   howpublished={\url{https://github.com/your-org/aoux-framework}},
   note={Version 2.0}
@@ -315,4 +319,5 @@ If you use AOUX in research or publications, please cite:
 
 ---
 
-**AOUX Framework** — *Analyse. Orchestrate. Reflect.*
+**AOUX Framework** — *Analyse. Orchestrate. Reflect.*  
+Brought to you by [AGANTILA](https://www.agantila.com)

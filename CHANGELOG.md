@@ -47,7 +47,7 @@ All notable changes to the AOUX Framework are documented in this file.
 ## [1.0] — 2026-05-24
 
 ### Added
-- Initial framework architecture with 5 layers
+- Initial framework architecture by AGANTILA Research with 5 layers
 - 4 phases: DISCOVER, DESIGN, EVALUATE, OPERATIONALIZE
 - 28 User Needs in 6 categories (U1-U6)
 - 24 Business Goals in 6 categories (B1-B6)
