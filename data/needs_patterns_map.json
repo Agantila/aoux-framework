@@ -1,0 +1,735 @@
+{
+  "version": "2.0",
+  "needs": [
+    {
+      "id": "U1.1",
+      "name": "Kontrollbehalt",
+      "category": "U1",
+      "priority": "critical",
+      "patterns": [
+        "P1.3",
+        "P3.1",
+        "P3.2"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U1.2",
+      "name": "Autonomie-Level",
+      "category": "U1",
+      "priority": "critical",
+      "patterns": [
+        "P1.3",
+        "P3.3"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U1.3",
+      "name": "Override",
+      "category": "U1",
+      "priority": "critical",
+      "patterns": [
+        "P3.1",
+        "P3.4"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U1.4",
+      "name": "Entscheidungsautorität",
+      "category": "U1",
+      "priority": "high",
+      "patterns": [
+        "P1.1",
+        "P1.2"
+      ],
+      "heuristics": [
+        "H13",
+        "H15"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U1.5",
+      "name": "Strategiekontrolle",
+      "category": "U1",
+      "priority": "high",
+      "patterns": [
+        "P3.2",
+        "P3.3"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U2.1",
+      "name": "Reasoning-Trace",
+      "category": "U2",
+      "priority": "critical",
+      "patterns": [
+        "P2.1"
+      ],
+      "heuristics": [
+        "H11",
+        "H14"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U2.2",
+      "name": "Status-Transparenz",
+      "category": "U2",
+      "priority": "high",
+      "patterns": [
+        "P2.2",
+        "P2.3"
+      ],
+      "heuristics": [
+        "H11"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U2.3",
+      "name": "Datenfluss-Sicht",
+      "category": "U2",
+      "priority": "critical",
+      "patterns": [
+        "P2.4"
+      ],
+      "heuristics": [
+        "H11",
+        "H15"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U2.4",
+      "name": "Komplexitätsreduktion",
+      "category": "U2",
+      "priority": "medium",
+      "patterns": [
+        "P2.2"
+      ],
+      "heuristics": [
+        "H11"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U2.5",
+      "name": "Konsequenz-Anzeige",
+      "category": "U2",
+      "priority": "high",
+      "patterns": [
+        "P2.1",
+        "P2.3"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U3.1",
+      "name": "Zuverlässigkeits-Tracking",
+      "category": "U3",
+      "priority": "high",
+      "patterns": [
+        "P6.1",
+        "P6.2"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U3.2",
+      "name": "Fehlerkultur",
+      "category": "U3",
+      "priority": "critical",
+      "patterns": [
+        "P4.1",
+        "P4.4"
+      ],
+      "heuristics": [
+        "H12"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U3.3",
+      "name": "Vertrauenssignale",
+      "category": "U3",
+      "priority": "high",
+      "patterns": [
+        "P6.1",
+        "P6.3"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U3.4",
+      "name": "Vertrauenskalibrierung",
+      "category": "U3",
+      "priority": "critical",
+      "patterns": [
+        "P6.4"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U3.5",
+      "name": "Vertrauens-Schwelle",
+      "category": "U3",
+      "priority": "medium",
+      "patterns": [
+        "P6.3",
+        "P1.3"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U4.1",
+      "name": "Task-Automatisierung",
+      "category": "U4",
+      "priority": "critical",
+      "patterns": [
+        "P1.4",
+        "P5.1"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U4.2",
+      "name": "Workflow-Beschleunigung",
+      "category": "U4",
+      "priority": "high",
+      "patterns": [
+        "P5.2",
+        "P5.4"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U4.3",
+      "name": "Multitasking",
+      "category": "U4",
+      "priority": "medium",
+      "patterns": [
+        "P5.1",
+        "P5.3"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U4.4",
+      "name": "Ressourcen-Optimierung",
+      "category": "U4",
+      "priority": "medium",
+      "patterns": [
+        "P5.2"
+      ],
+      "heuristics": [
+        "H13"
+      ],
+      "delegation_level": 4
+    },
+    {
+      "id": "U5.1",
+      "name": "Fehlerprävention",
+      "category": "U5",
+      "priority": "critical",
+      "patterns": [
+        "P4.1"
+      ],
+      "heuristics": [
+        "H12",
+        "H15"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U5.2",
+      "name": "Recovery-Path",
+      "category": "U5",
+      "priority": "critical",
+      "patterns": [
+        "P4.3"
+      ],
+      "heuristics": [
+        "H12"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U5.3",
+      "name": "Eskalation",
+      "category": "U5",
+      "priority": "high",
+      "patterns": [
+        "P4.2",
+        "P3.1"
+      ],
+      "heuristics": [
+        "H12",
+        "H15"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U5.4",
+      "name": "Undo/Rollback",
+      "category": "U5",
+      "priority": "high",
+      "patterns": [
+        "P3.4",
+        "P4.3"
+      ],
+      "heuristics": [
+        "H12"
+      ],
+      "delegation_level": 1
+    },
+    {
+      "id": "U6.1",
+      "name": "Adaptives Verhalten",
+      "category": "U6",
+      "priority": "high",
+      "patterns": [
+        "P2.1"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U6.2",
+      "name": "Personalisierung",
+      "category": "U6",
+      "priority": "medium",
+      "patterns": [
+        "P2.2"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U6.3",
+      "name": "Wissensaufbau",
+      "category": "U6",
+      "priority": "medium",
+      "patterns": [
+        "P2.3"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 2
+    },
+    {
+      "id": "U6.4",
+      "name": "Kontext-Lernen",
+      "category": "U6",
+      "priority": "high",
+      "patterns": [
+        "P2.1",
+        "P2.4"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 3
+    },
+    {
+      "id": "U6.5",
+      "name": "Feedback-Integration",
+      "category": "U6",
+      "priority": "medium",
+      "patterns": [
+        "P4.4",
+        "P6.4"
+      ],
+      "heuristics": [
+        "H14"
+      ],
+      "delegation_level": 3
+    }
+  ],
+  "patterns": [
+    {
+      "id": "P1.1",
+      "name": "Goal-Based Delegation",
+      "category": "P1",
+      "synergy": [
+        "P1.3",
+        "P2.1"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P1.2",
+      "name": "Constraint-Based Delegation",
+      "category": "P1",
+      "synergy": [
+        "P3.3"
+      ],
+      "conflict": [
+        "P1.4"
+      ]
+    },
+    {
+      "id": "P1.3",
+      "name": "Graduated Delegation",
+      "category": "P1",
+      "synergy": [
+        "P6.3",
+        "P6.4"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P1.4",
+      "name": "Template Delegation",
+      "category": "P1",
+      "synergy": [
+        "P5.2"
+      ],
+      "conflict": [
+        "P1.2"
+      ]
+    },
+    {
+      "id": "P2.1",
+      "name": "Reasoning Trace",
+      "category": "P2",
+      "synergy": [
+        "P6.1"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P2.2",
+      "name": "Activity Feed",
+      "category": "P2",
+      "synergy": [
+        "P5.4"
+      ],
+      "conflict": [
+        "P2.3"
+      ]
+    },
+    {
+      "id": "P2.3",
+      "name": "Progress Indicators",
+      "category": "P2",
+      "synergy": [
+        "P6.3"
+      ],
+      "conflict": [
+        "P2.2"
+      ]
+    },
+    {
+      "id": "P2.4",
+      "name": "Data Flow Visualization",
+      "category": "P2",
+      "synergy": [
+        "P3.2"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P3.1",
+      "name": "Emergency Brake",
+      "category": "P3",
+      "synergy": [
+        "P4.3"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P3.2",
+      "name": "Checkpoint Approval",
+      "category": "P3",
+      "synergy": [
+        "P1.3"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P3.3",
+      "name": "Scope Limiting",
+      "category": "P3",
+      "synergy": [
+        "P1.2"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P3.4",
+      "name": "Override",
+      "category": "P3",
+      "synergy": [
+        "P4.3"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P4.1",
+      "name": "Graceful Degradation",
+      "category": "P4",
+      "synergy": [
+        "P6.4"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P4.2",
+      "name": "Error Explanation",
+      "category": "P4",
+      "synergy": [
+        "P2.1"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P4.3",
+      "name": "Recovery Path",
+      "category": "P4",
+      "synergy": [
+        "P3.1"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P4.4",
+      "name": "Error Learning",
+      "category": "P4",
+      "synergy": [
+        "P6.3"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P5.1",
+      "name": "Parallel Delegation",
+      "category": "P5",
+      "synergy": [
+        "P5.3"
+      ],
+      "conflict": [
+        "P5.4"
+      ]
+    },
+    {
+      "id": "P5.2",
+      "name": "Pipeline",
+      "category": "P5",
+      "synergy": [
+        "P1.4"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P5.3",
+      "name": "Merge/Split",
+      "category": "P5",
+      "synergy": [
+        "P5.1"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P5.4",
+      "name": "Priority Queue",
+      "category": "P5",
+      "synergy": [
+        "P2.2"
+      ],
+      "conflict": [
+        "P5.1"
+      ]
+    },
+    {
+      "id": "P6.1",
+      "name": "Confidence Score",
+      "category": "P6",
+      "synergy": [
+        "P2.1"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P6.2",
+      "name": "Success History",
+      "category": "P6",
+      "synergy": [
+        "P6.4"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P6.3",
+      "name": "Trust Onboarding",
+      "category": "P6",
+      "synergy": [
+        "P1.3",
+        "P4.4"
+      ],
+      "conflict": []
+    },
+    {
+      "id": "P6.4",
+      "name": "Trust Recovery",
+      "category": "P6",
+      "synergy": [
+        "P4.1",
+        "P6.2"
+      ],
+      "conflict": []
+    }
+  ],
+  "heuristics": [
+    {
+      "id": "H1",
+      "name": "Visibility of System Status",
+      "weight": 0.08
+    },
+    {
+      "id": "H2",
+      "name": "Match Between System and Real World",
+      "weight": 0.07
+    },
+    {
+      "id": "H3",
+      "name": "User Control and Freedom",
+      "weight": 0.08
+    },
+    {
+      "id": "H4",
+      "name": "Consistency and Standards",
+      "weight": 0.06
+    },
+    {
+      "id": "H5",
+      "name": "Error Prevention",
+      "weight": 0.07
+    },
+    {
+      "id": "H6",
+      "name": "Recognition Rather Than Recall",
+      "weight": 0.05
+    },
+    {
+      "id": "H7",
+      "name": "Flexibility and Efficiency",
+      "weight": 0.06
+    },
+    {
+      "id": "H8",
+      "name": "Aesthetic and Minimalist Design",
+      "weight": 0.04
+    },
+    {
+      "id": "H9",
+      "name": "Help Users Recognize and Recover from Errors",
+      "weight": 0.07
+    },
+    {
+      "id": "H10",
+      "name": "Help and Documentation",
+      "weight": 0.04
+    },
+    {
+      "id": "H11",
+      "name": "Agent Transparency",
+      "weight": 0.1
+    },
+    {
+      "id": "H12",
+      "name": "Graceful Degradation",
+      "weight": 0.08
+    },
+    {
+      "id": "H13",
+      "name": "Autonomy Calibration",
+      "weight": 0.09
+    },
+    {
+      "id": "H14",
+      "name": "Explainability",
+      "weight": 0.06
+    },
+    {
+      "id": "H15",
+      "name": "Conflict Resolution",
+      "weight": 0.05
+    }
+  ],
+  "delegation_rules": {
+    "trust_to_level": [
+      {
+        "min_trust": 0,
+        "max_trust": 2.0,
+        "level": 1,
+        "name": "Vorschlagen"
+      },
+      {
+        "min_trust": 2.0,
+        "max_trust": 3.0,
+        "level": 2,
+        "name": "Checkpoint"
+      },
+      {
+        "min_trust": 3.0,
+        "max_trust": 4.0,
+        "level": 3,
+        "name": "Autonom"
+      },
+      {
+        "min_trust": 4.0,
+        "max_trust": 5.0,
+        "level": 4,
+        "name": "Vollautonom"
+      }
+    ],
+    "upgrade_after_successes": 5,
+    "downgrade_after_failures": 2,
+    "failure_window": 10
+  }
+}
