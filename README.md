@@ -10,6 +10,8 @@
 
 Created by **[AGANTILA](https://www.agantila.com)** — *Deniz Yilmaz*
 
+> 💡 **Coming soon:** A lean, agent-native variant of AOUX (lightweight prompt format, 5-minute onboarding) is in development and will be released as a separate repository.
+
 ---
 
 ## What is AOUX?
@@ -315,6 +317,7 @@ If you use AOUX in research or publications, please cite:
 - [x] v2.0 — Lean refactor (conversational mode, agent prompt)
 - [ ] v2.1 — Accessibility (G7) and Cultural Trust (G8)
 - [ ] v2.2 — Benchmarking database (industry comparison values)
+- [ ] v2.3 — AOUX Lean (lightweight agent-native variant, 5-min onboarding)
 - [ ] v3.0 — AOUX CLI (Hermes skill, `/aoux discover`, `/aoux score`)
 
 ---
